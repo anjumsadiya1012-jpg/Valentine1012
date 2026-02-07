@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hearts"></div>
+
+<!-- START -->
+<div class="container" id="startPage">
+  <h1>Hey Sameer 💕</h1>
+  <p>Will you be my Valentine?</p>
+  <button onclick="startJourney()">Yes 💖</button>
+  <button onclick="startJourney()">Always 😘</button>
+</div>
+
+<!-- GIFTS -->
+<div class="container hidden" id="giftsPage">
+  <h2>Choose Your Gift 🎁</h2>
+  <button onclick="openQuiz()">🎀 Gift 1</button>
+  <button onclick="openLetter()">💌 Gift 2</button>
+  <button onclick="openRose()">🌹 Gift 3</button>
+</div>
+
+<!-- QUIZ -->
+<div class="container hidden" id="quizPage">
+  <h2>Little Love Quiz 😄</h2>
+
+  <div id="q1">
+    <p>1. Who loves more?</p>
+    <button onclick="nextQ(2)">Me 😌</button>
+    <button onclick="nextQ(2)">Both 💕</button>
+  </div>
+
+  <div id="q2" class="hidden">
+    <p>2. Who is more cute?</p>
+    <button onclick="nextQ(3)">You 😍</button>
+    <button onclick="nextQ(3)">Me 😄</button>
+  </div>
+
+  <div id="q3" class="hidden">
+    <p>3. Forever together?</p>
+    <button onclick="backToGifts()">Yes Always 💖</button>
+  </div>
+</div>
+
+<!-- LETTER -->
+<div class="container hidden" id="letterPage">
+  <h2>For You 💌</h2>
+  <p class="letter">
+    Hey Sameer,<br><br>
+    You make my life softer and happier.<br>
+    With you, even normal days feel special.<br>
+    I’m grateful for you… always 💕
+  </p>
+  <button onclick="backToGifts()">Back 🎁</button>
+</div>
+
+<!-- ROSE -->
+<div class="container hidden" id="rosePage">
+  <div class="rose">🌹</div>
+  <h2>Happy Valentine’s Day Sam bby ❤️</h2>
+  <p>
+    I’m giving you this rose 🌹<br><br>
+    Will you be my forever Valentine, baby? 🥹💍
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

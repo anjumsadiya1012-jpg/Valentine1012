@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(#ff9a9e, #ff4d6d);
+  height: 100vh;
+  overflow: hidden;
+  color: #fff;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.25);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  width: 85%;
+  max-width: 420px;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 8px;
+  border: none;
+  border-radius: 25px;
+  background: #ff1744;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e60033;
+}
+
+.letter {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.rose {
+  font-size: 70px;
+  animation: float 2s infinite;
+}
+
+/* HEARTS */
+.hearts span {
+  position: absolute;
+  top: -10px;
+  font-size: 22px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
